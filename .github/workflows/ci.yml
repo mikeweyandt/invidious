@@ -42,7 +42,6 @@ jobs:
       matrix:
         stable: [true]
         crystal:
-          - 1.14.1
           - 1.15.1
           - 1.16.3
           - 1.17.1
@@ -66,7 +65,7 @@ jobs:
         shell: bash
 
       - name: Install Crystal
-        uses: crystal-lang/install-crystal@v1.9.5
+        uses: crystal-lang/install-crystal@v1.10.0
         with:
           crystal: ${{ matrix.crystal }}
 
@@ -138,7 +137,7 @@ jobs:
 
       - name: Install Crystal
         id: lint_step_install_crystal
-        uses: crystal-lang/install-crystal@v1.9.5
+        uses: crystal-lang/install-crystal@v1.10.0
         with:
           crystal: 1.22.3
 
